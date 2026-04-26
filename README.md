@@ -45,7 +45,7 @@
 )
 </div>
 <div align="center">
-<a href="https://git.io/typing-svg">![]<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2EB9C5&center=true&random=true&width=435&lines=Python;Django;PostgreSQL;Selenium;GIT;HTML5;CSS;JS" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2EB9C5&center=true&random=true&width=435&lines=Python;Django;PostgreSQL;Selenium;GIT;HTML5;CSS;JS" alt="Typing SVG" /></a>
 </div>
 </div>
 <hr style="height: 2px; background-color: black; border: none;">
